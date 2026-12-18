@@ -7,11 +7,25 @@
 
 **2nd Data Curation & Augmentation in Medical Imaging Workshop – ECCV 2026**
 
+🏆 **Best Paper Award** at the Data Curation & Augmentation in Medical Imaging Workshop at ECCV 2026. [Award announcement](https://lnkd.in/p/dxNwvn9N).
+
 [Paper](https://arxiv.org/abs/2608.28341) | [Generator](synth/README.md) | [Models](docs/model-cards.md) | [Citation](#citation)
 
 </div>
 
 XSpecCorr provides a synthetic cross-spectral correspondence generator, five trained checkpoints, and tools for inference and valid-pixel evaluation.
+
+## Repository structure
+
+| Folder | Contents |
+|---|---|
+| `synth/` | Synthetic dataset generator, configuration, flow visualization, dependencies and tests |
+| `models/` | Five trained cross-spectral model checkpoints |
+| `methods/` | RAFT, DIP, GMA, SEA-RAFT and SKFlow implementations and their licenses |
+| `xspec_corr/` | Model loading, inference, evaluation, augmentation utilities and tests |
+| `docs/` | Model information and software license provenance |
+
+The repository root also contains this README, the software license, citation metadata and the model environment configuration.
 
 ## Setup
 
