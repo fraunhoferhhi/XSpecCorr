@@ -7,7 +7,7 @@
 
 **2nd Data Curation & Augmentation in Medical Imaging Workshop – ECCV 2026**
 
-🏆 **Best Paper Award** at the Data Curation & Augmentation in Medical Imaging Workshop at ECCV 2026. [Award announcement](https://lnkd.in/p/dxNwvn9N).
+🏆 **Best Paper Award**. [Award announcement](https://lnkd.in/p/dxNwvn9N).
 
 [Paper](https://arxiv.org/abs/2608.28341) | [Generator](synth/README.md) | [Models](docs/model-cards.md) | [Citation](#citation)
 
