@@ -60,7 +60,7 @@ Synth separates geometric displacement from wavelength-dependent appearance. It 
 
 ## Data availability
 
-Synth downloads are planned for the [Fraunhofer HHI CVG website](https://cvg.hhi.fraunhofer.de/). The archives are not yet available there. The generator can be used independently.
+Synth downloads are available on [Fraunhofer HHI CVG website](https://cvg.hhi.fraunhofer.de/). The generator can be used independently.
 
 
 ## Published results
