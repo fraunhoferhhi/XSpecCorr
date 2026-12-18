@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+usgs.db
+synthetic_flow_samples/
+tmp/
+# Keep generated archives and checkpoints outside source control.
+*.zip
+*.tar
+*.tar.gz
+*.pth
+*.pt
+*.ckpt
+
+# Local datasets and IDE state
+/image_data/
+/.vs/
+
+# Release checkpoints explicitly included in this repository
+!/models/raft-sintel_xspec_v1.pth
+!/models/dip-sintel_xspec_v1.pth
+!/models/gma-sintel_xspec_v1.pth
+!/models/searaft-sintel_xspec_v1.pth
+!/models/skflow-sintel_xspec_v1.pth
+
+# Internal publication notes
+/docs/synth-review.md
+/docs/release-plan.md
+/docs/training.md
+
+# Optional upstream CUDA extension sources are not bundled
+/methods/RAFT/alt_cuda_corr/
